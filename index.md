@@ -72,7 +72,7 @@
 
 ---------
 <p style="font-size: 25px; font-weight: bold;" > Education </p> 
-- Ph.D., Computer Science, KU Leuven, Leuven, Belgium (2021–present)
+- Ph.D., Computer Science, KU Leuven, Leuven, Belgium (2021–2025)
 - M.Sc., Computer Engineering, Shiraz University, Shiraz, Iran (2017–2019)
 - B.Sc., Computer Engineering, Shiraz University, Shiraz, Iran (2012–2017)
 
