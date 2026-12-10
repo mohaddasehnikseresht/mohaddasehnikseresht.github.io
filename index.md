@@ -1,13 +1,71 @@
 <link rel="stylesheet" type="text/css" href="style.css">
 
- <h1>Mohaddaseh Nikseresht, PhD</h1>
+<h1>Mohaddaseh Nikseresht, PhD</h1>
+
 <div class="photo-text-container">
-    <img src="{{ site.photo }}" alt="Your Photo">
+    <img src="{{ site.photo }}" alt="Mohaddaseh Nikseresht">
+
     <div>
-     <p style="text-align: justify;"> I’m a Computer Science researcher at the Mechatronics Group (<a href="https://iiw.kuleuven.be/onderzoek/m-group">M-Group</a>) at <a href="https://iiw.kuleuven.be/onderzoek/m-group">KU Leuven</a>. I am fortunate enough to be advised by Prof. <a href="https://www.kuleuven.be/wieiswie/nl/person/00043341"> Jeroen Boydens</a> and co-advised by Prof. <a href="https://www.kuleuven.be/wieiswie/en/person/00066189"> Davy Pissoort </a> and Dr. <a href="https://www.kuleuven.be/wieiswie/nl/person/00099817"> Jens Vankeirsbilck</a>. I enjoy solving problems in the fields of AI and Machine Learning. My current research focuses on improving the reliability of Autonomous Mobile Robots (AMRs) against the effects of bit flips by employing advanced software protection techniques. My current research focuses on improving the reliability of Autonomous Mobile Robots (AMRs) against the effects of bit flips by employing advanced software protection techniques. My research is generously supported by KU Leuven, and partly supported by <a href="https://etn-sas.eu/our-project/#:~:text=The%20Safer%20Autonomous%20Systems%20ITN%20project%20is%20designed%20to%20get"> Marie Sklodowska-Curie Actions</a> as an early stage researcher. Prior to KU Leuven, I spend some amazing years at <a href="https://shirazu.ac.ir/en/home">Shiraz University</a> working on multi-objective optimization under uncertainty working with Prof. <a href="https://ece.shirazu.ac.ir/en/~m-raji"> Mohsen Raji</a>.</p> 
+        <p style="text-align: justify;">
+            I am a Software Engineer at 
+            <a href="https://quortex.io/">Quortex</a> 
+            (formerly Synamedia), based in Belgium, with a PhD 
+            in Computer Science from 
+            <a href="https://www.kuleuven.be/english">KU Leuven</a>.
+            My interests lie at the intersection of software engineering, 
+            embedded and real-time systems, software reliability, 
+            and intelligent optimisation. I enjoy solving complex 
+            engineering problems and translating research ideas 
+            into practical solutions.
+        </p>
+
+        <p style="text-align: justify;">
+            In my current role, I develop high-performance C/C++ 
+            software for Linux-based multimedia systems, working on 
+            video processing, real-time streaming, system integration, 
+            and software reliability. Prior to joining Synamedia, 
+            I worked as a Software Engineering Research Intern at 
+            <a href="https://www.bell-labs.com/">Nokia Bell Labs</a>, 
+            where I developed fault injection tools for embedded 
+            and real-time systems.
+        </p>
+
+        <p style="text-align: justify;">
+            I completed my PhD at the Mechatronics Group 
+            (<a href="https://iiw.kuleuven.be/onderzoek/m-group">M-Group</a>) 
+            at KU Leuven, under the supervision of Prof. 
+            <a href="https://www.kuleuven.be/wieiswie/nl/person/00043341">Jeroen Boydens</a>, 
+            Prof. 
+            <a href="https://www.kuleuven.be/wieiswie/en/person/00066189">Davy Pissoort</a>, 
+            and Dr. 
+            <a href="https://www.kuleuven.be/wieiswie/nl/person/00099817">Jens Vankeirsbilck</a>.
+            My doctoral research focused on improving the reliability 
+            and safety of Autonomous Mobile Robots (AMRs) through 
+            selective software hardening and fault injection techniques.
+            I was awarded a Marie Skłodowska-Curie Fellowship as part 
+            of the 
+            <a href="https://etn-sas.eu/">Safer Autonomous Systems (SAS)</a> 
+            European research project.
+        </p>
+
+        <p style="text-align: justify;">
+            Before moving to Belgium, I spent several wonderful years at 
+            <a href="https://shirazu.ac.ir/en/home">Shiraz University</a>, 
+            where I worked with Prof. 
+            <a href="https://ece.shirazu.ac.ir/en/~m-raji">Mohsen Raji</a> 
+            on multi-objective optimisation and task scheduling 
+            under uncertainty for embedded systems.
+        </p>
+
+        <p style="text-align: justify;">
+            I am particularly passionate about building reliable, 
+            efficient, and intelligent software systems. I enjoy 
+            continuous learning, exploring new technologies, 
+            and working on challenging problems that bring research 
+            and engineering together.
+        </p>
     </div>
 </div>
-
 
 
 
