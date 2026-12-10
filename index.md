@@ -136,8 +136,26 @@ _**Mohaddaseh Nikseresht**, Mohsen Raji_
    Published: 19 October 2022 [*[Project's Public Repository]*](https://gitlab.kuleuven.be/m-group-campus-brugge/distrinet_public/public_dfed_plugin) [*[PDF]*](./electronics-11-03380-v2.pdf)  
 
 ---------
-<p style="font-size: 25px; font-weight: bold;" > My PhD Journey in Pictures </p>
-<p> Explore some of the key highlights from my PhD research through these demo videos. Each video captures pivotal moments in my work—moments that inspired me to document and share my progress.These videos are available on my LinkedIn, organized by timeline, and to make them more accessible, I’ve recently uploaded a few selected ones to YouTube as well.</p>
+<p style="font-size: 25px; font-weight: bold;" > Research Projects &amp; Technical Demonstrations </p>
+<p style="text-align: justify;">
+    This section showcases selected projects and technical 
+    demonstrations from my doctoral research at KU Leuven, 
+    highlighting my hands-on experience in autonomous systems, 
+    robotics, embedded software, and software reliability.
+</p>
+
+<p style="text-align: justify;">
+    These videos demonstrate the practical implementation of 
+    research concepts, from autonomous robot control and 
+    ROS-based application development to fault injection 
+    and system reliability testing.
+</p>
+
+<p style="text-align: justify;">
+    I enjoy documenting and sharing my engineering journey, 
+    and these demonstrations offer a glimpse into the challenges 
+    I have explored and the solutions I have developed.
+</p>
  <div class="video-wrapper">
   <div class="video-container">
     <h2>Autonomous Mobile Robot Docking Demo: Precision with ROS Integration</h2>
