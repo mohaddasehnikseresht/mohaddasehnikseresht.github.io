@@ -80,11 +80,17 @@
 
 
 ---------
-<p style="font-size: 25px; font-weight: bold;" > Research Interests </p>
-- Reliability 
-- Embedded Systems
-- Optimization
-- Machine Learning
+<h2>Research &amp; Technical Interests</h2>
+
+<ul>
+    <li>Software Engineering and System Architecture</li>
+    <li>Embedded and Real-Time Systems</li>
+    <li>Software Reliability and Fault Tolerance</li>
+    <li>Autonomous Systems and Robotics</li>
+    <li>Algorithm Design and Multi-Objective Optimisation</li>
+    <li>Artificial Intelligence and Machine Learning</li>
+    <li>Multimedia Processing and Video Streaming</li>
+</ul>
 
 
 
